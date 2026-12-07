@@ -505,7 +505,7 @@ export class FlowController extends BaseScriptComponent {
       print("[Flow] report requested before two readings were recorded")
     }
     return {
-      title: "Blood Pressure Reading Report",
+      title: "For the doctor",
       subtitle: "Dad, " + this.dateTime(),
       body: lines.join("\n"),
       note: "These are home measurements to be reviewed by a healthcare professional."

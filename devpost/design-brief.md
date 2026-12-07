@@ -53,7 +53,7 @@ I'm beside Dad in the living room. He sits in a chair next to a small table, his
 - First reading: systolic, diastolic and pulse, labelled as sample readings.
 - Wait: a countdown, "Please wait at least one minute before taking the second reading." Real use: 60 s. "Take second reading" appears only when the countdown ends.
 - Review: both readings side by side, labelled as sample values, then a confirmation that both readings were recorded.
-- Report ("Blood Pressure Reading Report"):
+- Report ("For the doctor"):
   - "Dad" and the date and time, filled in automatically (default; no name entry);
   - first reading, second reading, the average of the two, and both pulses;
   - "These are home measurements to be reviewed by a healthcare professional."

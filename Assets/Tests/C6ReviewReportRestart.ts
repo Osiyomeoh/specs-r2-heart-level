@@ -35,7 +35,7 @@ export class C6ReviewReportRestart extends Scenario {
     const avgS = Math.round((f.firstSystolic + f.secondSystolic) / 2)
     const avgD = Math.round((f.firstDiastolic + f.secondDiastolic) / 2)
     const avgP = Math.round((f.firstPulse + f.secondPulse) / 2)
-    expect(text("FlowCard", "Title")).toBe("Blood Pressure Reading Report")
+    expect(text("FlowCard", "Title")).toBe("For the doctor")
     const sub = text("FlowCard", "Subtitle")
     print("[C6] report subtitle '" + sub + "'")
     expect(/^Dad, \d{1,2} [A-Z][a-z]{2} \d{4}, \d{1,2}:\d{2}$/.test(sub)).toBe(true)

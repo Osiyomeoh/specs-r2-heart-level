@@ -30,9 +30,11 @@
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
     cameraObject: false
+    chime: false
     coachCard: false
     dad: false
     demoMode: false
+    edgeArrow: false
     firstDiastolic: false
     firstPulse: false
     firstSystolic: false
@@ -53,6 +55,8 @@
       coachCard: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
       flowCard: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
       cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      edgeArrow: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      chime: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
       demoMode: false
       firstSystolic: !<float> 128.000000
       firstDiastolic: !<float> 78.000000

@@ -1,0 +1,63 @@
+- !<AssetImportMetadata/a487545b-e32a-4534-b694-1145bf912831>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d67f2eaf-d4de-4e07-a5c4-c4f8f494f6cb
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d67f2eaf-d4de-4e07-a5c4-c4f8f494f6cb
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 8b143dbe-f506-4577-9384-d98750b16a05
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/8b143dbe-f506-4577-9384-d98750b16a05>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 3af7d283-77e0-42f0-8b35-f15488f6fb21
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    fillColor: false
+    labelColor: false
+    textColor: false
+    textDistanceCm: false
+    widthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - widthCm: !<float> 30.000000
+      textDistanceCm: !<float> 70.000000
+      fillColor: !<Vec4> {x: 0.240000, y: 0.320000, z: 0.440000, w: 1.000000}
+      textColor: !<Vec4> {x: 0.970000, y: 0.970000, z: 1.000000, w: 1.000000}
+      labelColor: !<Vec4> {x: 1.000000, y: 0.850000, z: 0.550000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">FlowCardUI – checklist, countdowns, readings and report card</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float widthCm = 30 {"hint":"Card width in cm. Height grows with the content.", "widget":"slider", "min":22, "max":40, "step":0.5}'
+    - '// @input float textDistanceCm = 70 {"hint":"Viewing distance the text is sized for, in cm.", "widget":"slider", "min":50, "max":130, "step":1}'
+    - '// @input vec4 fillColor = "{0.24, 0.32, 0.44, 1.0}" {"hint":"Card fill. Keep it light enough to show on the additive display.", "widget":"color"}'
+    - '// @input vec4 textColor = "{0.97, 0.97, 1.0, 1.0}" {"hint":"Main text colour.", "widget":"color"}'
+    - '// @input vec4 labelColor = "{1.0, 0.85, 0.55, 1.0}" {"hint":"Colour of the demo-mode label and the sample-reading labels.", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'

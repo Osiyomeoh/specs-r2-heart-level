@@ -1,0 +1,99 @@
+- !<AssetImportMetadata/0ee23efa-92e9-4dde-9f0d-c19c8da385e3>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 474a93cc-9969-4a0a-a1c8-1b7d3345e000
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 474a93cc-9969-4a0a-a1c8-1b7d3345e000
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5cef0a1e-a162-461c-aa41-618c9ecda1dc
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5cef0a1e-a162-461c-aa41-618c9ecda1dc>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: acd8db9b-e887-4ed3-bc61-23d5777110d2
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    atLevelColor: false
+    cuff: false
+    cuffFraction: false
+    cuffOutline: false
+    debugColliders: false
+    forearmGrab: false
+    forearmHandle: false
+    heartLine: false
+    heartMarker: false
+    offLevelColor: false
+    outlineMaterial: false
+    startGapCm: false
+    upperArmPivot: false
+    upperArmVisual: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - upperArmPivot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      upperArmVisual: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cuff: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cuffOutline: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      forearmHandle: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      forearmGrab: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      heartMarker: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      heartLine: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      outlineMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      startGapCm: !<float> 8.000000
+      cuffFraction: 0.720000
+      offLevelColor: !<Vec3> {x: 1.000000, y: 0.720000, z: 0.300000}
+      atLevelColor: !<Vec3> {x: 0.350000, y: 0.950000, z: 0.550000}
+      debugColliders: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">DadFigure – stand-in for Dad, his movable arm and the heart-level guides</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - "// @input SceneObject upperArmPivot {\"hint\":\"Pivot at Dad's left shoulder. The upper arm and cuff hang from it and aim at the elbow.\"}"
+    - '// @input SceneObject upperArmVisual {"hint":"Upper-arm cylinder (child of the pivot). Stretched to reach the elbow."}'
+    - '// @input SceneObject cuff {"hint":"BP cuff cylinder (child of the pivot). Slides with the upper arm."}'
+    - '// @input SceneObject cuffOutline {"hint":"Cuff outline parent (child of the pivot). The outline rings are built here at runtime."}'
+    - '// @input SceneObject forearmHandle {"hint":"Forearm handle at the elbow. Dragged up and down; carries the forearm and hand."}'
+    - '// @input SceneObject forearmGrab {"hint":"Unit-scale child of the forearm handle that holds the grab collider."}'
+    - "// @input SceneObject forearmVisual {\"hint\":\"Forearm cylinder (child of the forearm handle). Its width gives the forearm's radius.\"}"
+    - '// @input SceneObject pillow {"hint":"Pillow on the table (child of DadRoot). Rises and squashes so the forearm always rests on it."}'
+    - '// @input SceneObject tableTop {"hint":"Table top box. Its top face is where the pillow and cushion stand."}'
+    - "// @input SceneObject heartMarker {\"hint\":\"Marker at Dad's mid-sternum. Its height is heart level.\"}"
+    - '// @input SceneObject heartLine {"hint":"Horizontal heart-level line. Turns green when the cuff is at heart level."}'
+    - '// @input Asset.Material outlineMaterial {"hint":"Material for the cuff outline rings (unlit, light colour)."}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float startGapCm = 8 {"hint":"How far below heart level the middle of the cuff starts, in cm.", "widget":"slider", "min":-12, "max":12, "step":0.5}'
+    - '// @input float cuffFraction = 0.72 {"hint":"Where the cuff sits along the upper arm, from shoulder (0) to elbow (1).", "widget":"slider", "min":0.4, "max":0.9, "step":0.01}'
+    - '// @input vec3 offLevelColor = "{1.0, 0.72, 0.3}" {"hint":"Heart line colour while the cuff is off heart level.", "widget":"color"}'
+    - '// @input vec3 atLevelColor = "{0.35, 0.95, 0.55}" {"hint":"Heart line colour when the cuff is at heart level.", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Debug"}'
+    - '// @input bool debugColliders {"hint":"Draw the forearm grab collider as a wireframe."}'
+    - '// @ui {"widget":"group_end"}'

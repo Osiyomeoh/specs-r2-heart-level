@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/c318f008-2874-4ec2-9800-ef1ae9c46998>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c74ca87c-35e7-44bc-8c16-d7a7c90b0eb3
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c74ca87c-35e7-44bc-8c16-d7a7c90b0eb3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 590715f3-ea01-4a06-90fb-a3cb58a7e20f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/590715f3-ea01-4a06-90fb-a3cb58a7e20f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 00000000-0000-0000-0000-000000000000
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    {}
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    -
+      {}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">EdgeArrow – points at the cuff or the card when it is out of view</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Component.Camera camera {"hint":"The main camera. The arrow is drawn in front of it."}'
+    - '// @input Asset.Material material {"hint":"Unlit material for the chevron. It is cloned and coloured at runtime."}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input vec3 color = "{1.0, 0.85, 0.55}" {"hint":"Chevron colour. Same amber as the card labels; never black on the additive display.", "widget":"color"}'
+    - '// @input float depthCm = 60 {"hint":"How far in front of the eye the arrow is drawn, cm.", "widget":"slider", "min":30, "max":120, "step":1}'
+    - '// @input float sizeCm = 3 {"hint":"Chevron height, cm.", "widget":"slider", "min":1, "max":8, "step":0.1}'
+    - '// @ui {"widget":"group_end"}'

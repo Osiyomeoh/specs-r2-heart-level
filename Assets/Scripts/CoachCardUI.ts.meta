@@ -1,0 +1,75 @@
+- !<AssetImportMetadata/ab477b4d-15f3-48a3-b509-cc61f386880c>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d2e5cfa7-560a-4b6e-9c2a-1b22b15b3c00
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d2e5cfa7-560a-4b6e-9c2a-1b22b15b3c00
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> e0079fb5-36f3-40c4-b1af-05aa18e9d3ae
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/e0079fb5-36f3-40c4-b1af-05aa18e9d3ae>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: dd116e74-f38d-410e-b431-241058988693
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    checkIcon: false
+    fillColor: false
+    imageMaterial: false
+    offsetFromCuffCm: false
+    okColor: false
+    textColor: false
+    textDistanceCm: false
+    widthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - checkIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      imageMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      widthCm: !<float> 24.000000
+      textDistanceCm: !<float> 90.000000
+      fillColor: !<Vec4> {x: 0.240000, y: 0.320000, z: 0.440000, w: 1.000000}
+      textColor: !<Vec4> {x: 0.970000, y: 0.970000, z: 1.000000, w: 1.000000}
+      okColor: !<Vec4> {x: 0.450000, y: 1.000000, z: 0.600000, w: 1.000000}
+      offsetFromCuffCm: !<Vec3> {x: 26.000000, y: 0.000000, z: 3.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">CoachCardUI – alignment coach card beside the cuff</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.Texture checkIcon {"hint":"Check icon shown with the at-level message (white PNG, tinted green)."}'
+    - '// @input Asset.Material imageMaterial {"hint":"Image material template for the check icon. Cloned at runtime."}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float widthCm = 24 {"hint":"Card width in cm. Height grows with the text.", "widget":"slider", "min":18, "max":34, "step":0.5}'
+    - '// @input float textDistanceCm = 90 {"hint":"Viewing distance the text is sized for, in cm.", "widget":"slider", "min":50, "max":130, "step":1}'
+    - '// @input vec4 fillColor = "{0.24, 0.32, 0.44, 1.0}" {"hint":"Card fill. Keep it light enough to show on the additive display.", "widget":"color"}'
+    - '// @input vec4 textColor = "{0.97, 0.97, 1.0, 1.0}" {"hint":"Main text colour.", "widget":"color"}'
+    - '// @input vec4 okColor = "{0.45, 1.0, 0.6, 1.0}" {"hint":"Green used for the check and the at-level message.", "widget":"color"}'
+    - '// @input vec3 offsetFromCuffCm = "{26.0, 0.0, 3.0}" {"hint":"Card centre relative to the middle of the cuff, in world cm (x out to the side, y up, z toward the viewer)."}'
+    - '// @ui {"widget":"group_end"}'

@@ -1,0 +1,89 @@
+- !<AssetImportMetadata/824ba91a-dc05-41f2-be0a-2b678c077157>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ed24edca-5d9b-4519-80a2-e4e28d3305cd
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ed24edca-5d9b-4519-80a2-e4e28d3305cd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> adf332ef-7602-4587-b3d1-26295ba5f16d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/adf332ef-7602-4587-b3d1-26295ba5f16d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 89c24402-6834-4202-8feb-d60e7dd9c8b8
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    coachCard: false
+    dad: false
+    demoMode: false
+    firstDiastolic: false
+    firstPulse: false
+    firstSystolic: false
+    flowCard: false
+    secondDiastolic: false
+    secondPulse: false
+    secondSystolic: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - dad: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      coachCard: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      flowCard: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      demoMode: false
+      firstSystolic: !<float> 128.000000
+      firstDiastolic: !<float> 78.000000
+      firstPulse: !<float> 72.000000
+      secondSystolic: !<float> 124.000000
+      secondDiastolic: !<float> 76.000000
+      secondPulse: !<float> 70.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">FlowController – reading protocol from arm alignment to report</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input AssignableType_1 dad {"hint":"The stand-in for Dad (DadRoot)."}'
+    - '// @input AssignableType_2 coachCard {"hint":"Coach card beside the cuff."}'
+    - '// @input AssignableType_3 flowCard {"hint":"Card above the table for the checklist, countdowns, readings and report."}'
+    - '// @input SceneObject cameraObject {"hint":"The main camera. Both cards turn to face it."}'
+    - '// @input AssignableType_4 edgeArrow {"hint":"Arrow at the edge of view that points at the cuff or the card when it is out of sight."}'
+    - '// @input Component.AudioComponent chime {"hint":"Plays once when the cuff reaches heart level."}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input bool demoMode {"hint":"Shortens the quiet rest to about 5 s and the wait to about 3 s, and labels every card. Off for real use."}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Sample readings"}'
+    - '// @input float firstSystolic = 128 {"hint":"First sample reading: systolic (mmHg).", "widget":"slider", "min":80, "max":200, "step":1}'
+    - '// @input float firstDiastolic = 78 {"hint":"First sample reading: diastolic (mmHg).", "widget":"slider", "min":40, "max":130, "step":1}'
+    - '// @input float firstPulse = 72 {"hint":"First sample reading: pulse (beats per minute).", "widget":"slider", "min":40, "max":140, "step":1}'
+    - '// @input float secondSystolic = 124 {"hint":"Second sample reading: systolic (mmHg).", "widget":"slider", "min":80, "max":200, "step":1}'
+    - '// @input float secondDiastolic = 76 {"hint":"Second sample reading: diastolic (mmHg).", "widget":"slider", "min":40, "max":130, "step":1}'
+    - '// @input float secondPulse = 70 {"hint":"Second sample reading: pulse (beats per minute).", "widget":"slider", "min":40, "max":140, "step":1}'
+    - '// @ui {"widget":"group_end"}'
